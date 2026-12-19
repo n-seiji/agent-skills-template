@@ -1,6 +1,6 @@
 ---
 name: create-skills-marketplace
-description: Scaffold a plugin-marketplace repository that publishes agent skills to both Claude Code and Codex. Keeps skill bodies in a single directory and exposes them to plugins via relative symbolic links, and sets up installation docs.
+description: Scaffold a plugin-marketplace repository that publishes agent skills to both Claude Code and Codex. Keeps skill bodies inside the plugin and exposes them at the repo root via relative symbolic links, and sets up installation docs.
 ---
 
 # create-skills-marketplace
@@ -32,8 +32,7 @@ is itself the finished example.
 
 ## Design principles
 
-1. **Canonical skill bodies live inside a plugin** (e.g. `plugins/<p>/skills/<name>`). The repo-root `skills/` directory holds relative symlinks for discovery. This direction matters: Codex's plugin installer copies the plugin directory without materializing symlinks, so a symlink on the plugin side ships an empty skill. Multiple plugins can still share one skill with no
-   duplicated content.
+1. **Canonical skill bodies live inside a plugin** (e.g. `plugins/<p>/skills/<name>`). The repo-root `skills/` directory holds relative symlinks for discovery. This direction matters: Codex's plugin installer copies the plugin directory without materializing symlinks, so a symlink on the plugin side ships an empty skill.
 2. Symlinks must be **repo-relative paths** (`../plugins/<p>/skills/<name>`).
    Absolute paths break after clone.
 3. Write skill bodies agent-agnostically. Claude Code specific invocation
@@ -67,7 +66,7 @@ is itself the finished example.
 
 # Codex
 codex plugin marketplace add <owner>/<repo>
-codex plugin install <plugin>
+codex plugin add <plugin>@<marketplace-name>
 ```
 
 ## Checklist

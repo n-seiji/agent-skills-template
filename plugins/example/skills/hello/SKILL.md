@@ -7,8 +7,8 @@ description: Minimal skill to verify that this marketplace setup is installed co
 
 A minimal skill for verifying installation.
 
-The source of truth for this file is `skills/hello/` at the repository root;
-`plugins/example/skills/hello` is a symbolic link to it.
+This file is the source of truth; `skills/hello` at the repository root is a
+symbolic link to this directory.
 
 ## Steps
 

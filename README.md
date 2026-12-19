@@ -41,7 +41,7 @@ See [docs/installation.md](docs/installation.md).
 
 # Codex
 codex plugin marketplace add n-seiji/agent-skills-template
-codex plugin install example
+codex plugin add example@agent-skills-template
 ```
 
 ## Create your own
