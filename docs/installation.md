@@ -14,7 +14,7 @@ Skills load automatically; slash commands are available as `/example:<command>`.
 
 ```
 codex plugin marketplace add n-seiji/agent-skills-template
-codex plugin install example
+codex plugin add example@agent-skills-template
 ```
 
 Verify: `example` appears in `codex plugin list`.

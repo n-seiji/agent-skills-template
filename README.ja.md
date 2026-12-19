@@ -42,7 +42,7 @@ English: [README.md](README.md)
 
 # Codex
 codex plugin marketplace add n-seiji/agent-skills-template
-codex plugin install example
+codex plugin add example@agent-skills-template
 ```
 
 ## このテンプレートから新しいリポジトリを作る
